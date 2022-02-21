@@ -1,0 +1,1 @@
+ICP5 demonstrates a use case where we have utilized Angular along with html, css. In this ICP5 we have developed 2 modules one is Todo application tracker where user can add Todo tasks and delete it once completed and Second one is Timer where user can track the time left to complete the taks.
