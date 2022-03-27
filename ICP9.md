@@ -1,0 +1,1 @@
+In this ICP we have developed an android app which demonstrates the use case of Pizza ordering app where user gives the inputs like toppings, size and quantity of the pizza, and user can see the total price and order summary and can email the order summary to his email.
