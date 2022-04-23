@@ -1,0 +1,1 @@
+In this ICP we have demonstrated fetching the Github user details by performing API calls. We have developed this using android studio with Java as backend language.
